@@ -311,6 +311,15 @@ I used the [Pagespeed Insights tool](https://pagespeed.web.dev/) to check my web
 
 ## Deployment
 
+### Optional Gitpod usage reporting
+
+Gitpod sources `.vscode/uptime.sh` on startup. It skips reporting unless
+`UPTIME_API_KEY` is set. Only enable it with an authorized key for the
+template's usage webhook. Store it as a repository-scoped Gitpod environment
+variable before starting the workspace. The script sends a random session ID,
+a timestamp and workspace activity at startup and every five minutes.
+Keep the key out of Git and the published GitHub Pages site.
+
 ### GitHub Pages
 
 The project was deployed to GitHub Pages using the following steps...
